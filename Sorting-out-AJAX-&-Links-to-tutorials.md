@@ -2,7 +2,9 @@ AJAX is the process of sending & receiving info from the server.
 
 jQuery & Angular.js both handle AJAX. Both also provide tools for manipulating the DOM.
 
-Bootstrap uses jQuery to manipulate the DOM. Foundation for Apps (by ZURB) uses Angular.js.
+Angularjs is a "framework" that enforces MVC on the client side. Flask would handle the database and provide a "RESTful" API, ie being responsible for updating the data model. Angularjs, in javascript, has its own controller and url router. This factors front-end from back-end. It can also be used with Bootstrap for presentation things.
+
+Bootstrap JS uses jQuery to manipulate the DOM. Foundation for Apps (by ZURB) uses Angular.js.
 
 
 
