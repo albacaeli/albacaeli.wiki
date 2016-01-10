@@ -6,6 +6,8 @@ Angularjs is a "framework" that enforces MVC on the client side. Flask would han
 
 Bootstrap JS uses jQuery to manipulate the DOM. Foundation for Apps (by ZURB) uses Angular.js.
 
+Angular.js apps can use Bootstrap for CSS. There are also examples for using Angular.js with Flask. I've completed the tutorial at codeschool.com, and I think Angular.js is a great option. JSON queries via $http.get(...).success().fail() interface, and no explicit DOM manipulation. 
+
 
 
 Tutorials & References:
