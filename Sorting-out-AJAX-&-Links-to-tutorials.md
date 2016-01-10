@@ -1,3 +1,17 @@
+# General Architecture
+
+Backend: Use Flask to run a "RESTful" API, ie that the flask app is only responsible for managing the data model & database. User interaction, form validation, and user views are all handled by the front end framework. Allows for multiple possible front ends (web or app).
+
+Front end framework: A javascript framework that provides interactivity, form validation, and fires off AJAX requests for data from the backend api.
+
+Possible tutorials:
+* http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask
+http://blog.miguelgrinberg.com/post/writing-a-javascript-rest-client
+* http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful
+* http://blog.miguelgrinberg.com/post/restful-authentication-with-flask
+
+# Front end options
+
 AJAX is the process of sending & receiving info from the server.
 
 jQuery & Angular.js both handle AJAX. Both also provide tools for manipulating the DOM.
@@ -24,3 +38,7 @@ Flask + Angular.js:
 * http://codehandbook.org/creating-an-angularjs-app-powered-by-python-flask-restful-api/
 
 Apparently, jinja and angular use "{{ }}" for variables, causing problems. This can be fixed: http://flask-triangle.readthedocs.org/en/develop/tutorial/part1.html
+
+# Bootstrapping Options
+
+ https://github.com/shea256/flask-app-generator
